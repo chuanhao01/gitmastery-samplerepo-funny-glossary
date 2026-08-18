@@ -1,1 +1,1 @@
-debugging: Playing detective to solve a crime that you committed.
+documentation: Evidence that someone once cared.
